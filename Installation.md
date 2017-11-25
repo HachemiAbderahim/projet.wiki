@@ -1,5 +1,8 @@
 
-Suivre les mêmes étapes de [Installation](https://github.com/pja35/SXP/wiki/Installation)...Sauf pour l'installation de la GUI : Pour ## Windows il faut remplacer la ligne :
+Suivre les mêmes étapes de [Installation](https://github.com/pja35/SXP/wiki/Installation)...Sauf pour l'installation de la GUI : 
+## Windows 
+
+remplacer la ligne :
 
 electron-packager . SXP --platform=windows --arch=x64 –version=1.2.3 par :
 
