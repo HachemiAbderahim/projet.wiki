@@ -1,5 +1,6 @@
-This is the SXP code wiki, to try, understand, and contribute to SXP.
-The SXP protocol wiki is here: https://pja35.github.io/SXP/wiki/.
+SXP est une application d'échange en ligne.
+
+Vous trouverez ici tout ce qui concerne le test du protocole SXP (TestSXP) sous forme de Wiki pour comprendre comment ça fonctionne.
 
 [Installation](https://github.com/HachemiAbderahim/projet/wiki/Installation).
 
