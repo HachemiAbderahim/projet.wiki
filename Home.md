@@ -4,7 +4,7 @@ Vous trouverez ici tout ce qui concerne le test du protocole SXP (TestSXP) sous 
 
 [Installation](https://github.com/HachemiAbderahim/projet/wiki/Installation)
 
-**_Les Packages essentiels _**:
+**Les Packages essentiels **:
 
  [Network](https://github.com/HachemiAbderahim/projet/wiki/Network)
 
