@@ -16,10 +16,11 @@ SXP (Secure eXchange Protocols) est un projet visant à créer une suite de prot
 * [Abderahim Radoua](https://www.researchgate.net/profile/Abderrahim_Radoua)
 * [Julien Prudhome]((julien.prudhomme@etu.univ-amu.fr))
 
-
-
-
-Vous trouverez ici tout ce qui concerne le test du protocole SXP (TestSXP) sous forme de Wiki pour comprendre comment ça fonctionne.
+### TestSXP
+#### Objectifs : 
+* Vérifier les tests gradle et corriger les erreurs qui ne passent pas.
+* Vérifier et corriger le comportement des bases de données d'une session à l'autre.
+* Tester les aspects réseaux
 
 
 ** Les Packages essentiels  : **
