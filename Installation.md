@@ -1,5 +1,7 @@
 
-Suivre les mêmes étapes de [Installation](https://github.com/pja35/SXP/wiki/Installation)...Sauf pour l'installation de la GUI : 
+Suivre les mêmes étapes de [Installation](https://github.com/pja35/SXP/wiki/Installation)
+...Sauf pour l'installation de la GUI il faut: 
+
 ## Windows 
 
 remplacer la ligne :
