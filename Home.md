@@ -1,6 +1,7 @@
 ## SXP c'est quoi?
 
 SXP (Secure eXchange Protocols) est un projet visant à créer une suite de protocoles sécurisée ouverte, peer-to-peer, pour des échanges de contrats multipartites.
+## Installation du projet
 
 [Installation](https://github.com/HachemiAbderahim/projet/wiki/Installation)
 
