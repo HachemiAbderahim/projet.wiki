@@ -1,4 +1,4 @@
-SXP est une application d'échange en ligne.
+SXP est un projet visant à créer une suite de protocoles sécurisée ouverte, omniprésente, peer-to-peer, pour des échanges de contrats multipartites.
 
 Vous trouverez ici tout ce qui concerne le test du protocole SXP (TestSXP) sous forme de Wiki pour comprendre comment ça fonctionne.
 
