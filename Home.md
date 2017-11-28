@@ -11,16 +11,21 @@ SXP (Secure eXchange Protocols) est un projet visant à créer une suite de prot
 ### Auteurs 
 * [Pablo Arrighi](http://pageperso.lif.univ-mrs.fr/~pablo.arrighi/)
 * [Kevin Perrot](http://pageperso.lif.univ-mrs.fr/~kevin.perrot/)
-* [Nathanael Eon](nathanael.eon@centrale-marseille.fr)
+* [Nathanael Eon](mailto:nathanael.eon@centrale-marseille.fr)
 * [Denis Arrivault](http://www.lif.univ-mrs.fr/annuaire/personne/1255395)
 * [Abderahim Radoua](https://www.researchgate.net/profile/Abderrahim_Radoua)
-* [Julien Prudhome]((julien.prudhomme@etu.univ-amu.fr))
+* [Julien Prudhome]((mailto:julien.prudhomme@etu.univ-amu.fr))
+
+### Groupe TestSXP2 
+* [Hachemi Abderahim](mailto:abderahim.hachemi@etu.univ-amu.fr)
+* [Madi Ahmed Takie eddine](mailto:ahmed-takie-eddine.madi@etu.univ-amu.fr)
 
 ### TestSXP
 #### Objectifs : 
 * Vérifier les tests gradle et corriger les erreurs qui ne passent pas.
 * Vérifier et corriger le comportement des bases de données d'une session à l'autre.
-* Tester les aspects réseaux
+* Tester les aspects réseaux.
+
 
 
 ** Les Packages essentiels  : **
