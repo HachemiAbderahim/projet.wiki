@@ -13,7 +13,6 @@ Toutes les informations pour l'utilisation de SXP se trouvent ici [SXPwiki](http
 
 ### Auteurs 
 * [Pablo Arrighi](http://pageperso.lif.univ-mrs.fr/~pablo.arrighi/)
-* [Kevin Perrot](http://pageperso.lif.univ-mrs.fr/~kevin.perrot/)
 * [Nathanael Eon](mailto:nathanael.eon@centrale-marseille.fr)
 * [Denis Arrivault](http://www.lif.univ-mrs.fr/annuaire/personne/1255395)
 * [Abderahim Radoua](https://www.researchgate.net/profile/Abderrahim_Radoua)
