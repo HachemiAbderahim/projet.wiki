@@ -1,1 +1,1 @@
-n
+Avec SXP, les utilisateurs peuvent publier ce qu'ils ont à offrir et trouver ce qui répond à leurs exigences. À un moment donné, un accord peut être trouvé et officialisé dans un contrat. D'où la nécessité de protocoles de signature de contrat.  ce package contient une implémentation de la version à deux parties de ce protocole.
