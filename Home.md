@@ -2,7 +2,8 @@ SXP est un projet visant à créer une suite de protocoles sécurisée ouverte, 
 
 Vous trouverez ici tout ce qui concerne le test du protocole SXP (TestSXP) sous forme de Wiki pour comprendre comment ça fonctionne.
 
-[Installation](https://github.com/HachemiAbderahim/projet/wiki/Installation)
+**
+**[Installation](https://github.com/HachemiAbderahim/projet/wiki/Installation)
 
 ** Les Packages essentiels  : **
 
