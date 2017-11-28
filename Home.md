@@ -8,13 +8,16 @@ SXP (Secure eXchange Protocols) est un projet visant à créer une suite de prot
 
 * ### [Installation](https://github.com/HachemiAbderahim/projet/wiki/Installation)
 
+### Manuel d'utilisation
+Toutes les informations pour l'utilisation de SXP se trouvent ici [SXPwiki](https://github.com/pja35/SXP/wiki).
+
 ### Auteurs 
 * [Pablo Arrighi](http://pageperso.lif.univ-mrs.fr/~pablo.arrighi/)
 * [Kevin Perrot](http://pageperso.lif.univ-mrs.fr/~kevin.perrot/)
 * [Nathanael Eon](mailto:nathanael.eon@centrale-marseille.fr)
 * [Denis Arrivault](http://www.lif.univ-mrs.fr/annuaire/personne/1255395)
 * [Abderahim Radoua](https://www.researchgate.net/profile/Abderrahim_Radoua)
-* [Julien Prudhome]((mailto:julien.prudhomme@etu.univ-amu.fr))
+* [Julien Prudhome](mailto:julien.prudhomme@etu.univ-amu.fr)
 
 ### Groupe TestSXP2 
 * [Hachemi Abderahim](mailto:abderahim.hachemi@etu.univ-amu.fr)
@@ -28,8 +31,9 @@ SXP (Secure eXchange Protocols) est un projet visant à créer une suite de prot
 
 
 
-** Les Packages essentiels  : **
-
+### Packages
+ [Controller]()
+ [Protocol]()
  [Network](https://github.com/HachemiAbderahim/projet/wiki/Network)
 
  [Model](https://github.com/HachemiAbderahim/projet/wiki/Model)  
