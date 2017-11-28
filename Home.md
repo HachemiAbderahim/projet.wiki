@@ -32,13 +32,13 @@ Toutes les informations pour l'utilisation de SXP se trouvent ici [SXPwiki](http
 
 
 ### Packages
- 1. [Controller](https://github.com/HachemiAbderahim/projet/wiki/Controller)
+ 1. [Package: Controller](https://github.com/HachemiAbderahim/projet/wiki/Controller)
 
- 2. [Protocol](https://github.com/HachemiAbderahim/projet/wiki/Protocol)
+ 2. [Package: Protocol](https://github.com/HachemiAbderahim/projet/wiki/Protocol)
 
- 3. [Network](https://github.com/HachemiAbderahim/projet/wiki/Network)
+ 3. [Package: Network](https://github.com/HachemiAbderahim/projet/wiki/Network)
 
- 4. [Model](https://github.com/HachemiAbderahim/projet/wiki/Model)  
+ 4. [Package: Model](https://github.com/HachemiAbderahim/projet/wiki/Model)  
 
 
 
