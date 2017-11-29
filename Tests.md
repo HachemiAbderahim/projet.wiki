@@ -13,6 +13,9 @@ Après avoir fait un premier build, plusieurs tests ne passent pas, notamment :
 2. La méthode ``"testStoreInKeystore"`` dans le package ``"Crypt.impl.certificate.X509V3GeneratorTest"`` qui affichent une erreur de comparaison
 
 3. Les méthodes ``"TestMessage" et "TestAdvertAsync"`` dans le package ``"Network.impl.EstablisherServiceTest"`` qui affichent des erreurs d'inssertion
+* Ce test ne peut pas être lancé comme un test de junit
+  Nous devons lancer 2 pairs que le protocole JXTA ne pourra pas faire, donc, nous devons le tester manuellement par 
+  démarrage de 2 applications
 
 4. Dans le package``"protool.impl.SigmaEstablisherTest"`` avec une erreur qui dit que l'entrée trop grande pour le chiffrement ElGamal avec 125 caractères
 
