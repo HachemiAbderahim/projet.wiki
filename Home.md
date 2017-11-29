@@ -38,6 +38,8 @@ Toutes les informations pour l'utilisation de SXP se trouvent ici [SXPwiki](http
  3. [Package: Network](https://github.com/HachemiAbderahim/projet/wiki/Network)
 
  4. [Package: Model](https://github.com/HachemiAbderahim/projet/wiki/Model)  
+ 
+ 5. Un dossier "Test", ou il y a tout les tests effectuer 
 
 
 
