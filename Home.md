@@ -46,5 +46,7 @@ Toutes les informations pour l'utilisation de SXP se trouvent ici [SXPwiki](http
 
 
 ### TO DO : 
-* 
+* Trouver des solutions pour le problème de bases de données
+* Implémenter quelques tests pour le package Network
+* Trouver une solution pour lancer 2 fois l'application, pour tester les aspects réseaux...voir Docker/Travis
 
