@@ -30,7 +30,7 @@ Toutes les informations pour l'utilisation de SXP se trouvent ici [SXPwiki](http
 
 
 
-### Packages
+### Packages essentiels
  1. [Package: Controller](https://github.com/HachemiAbderahim/projet/wiki/Controller)
 
  2. [Package: Protocol](https://github.com/HachemiAbderahim/projet/wiki/Protocol)
