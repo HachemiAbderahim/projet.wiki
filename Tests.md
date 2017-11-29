@@ -1,7 +1,7 @@
 ## Lancer les tests
 ### Via Eclipse
 
-Après l'installation de Gradle, Les tests sont lancés avec "Gradle Build" en allant dans le "Gradle tasks", Application> build> build
+Après l'installation de Gradle, Les tests sont lancés avec "Gradle Build" en allant dans le "Gradle tasks", ``Application> build> build``
 
 
 ### Liste des bugs 
