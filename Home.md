@@ -41,7 +41,10 @@ Toutes les informations pour l'utilisation de SXP se trouvent ici [SXPwiki](http
  
  5. Un dossier "Test", ou on trouve les fichiers de test, généralement JUnit, reflétant l'arborescence du projet 
 
-
+### Lancement des tests
 ### [Tests](https://github.com/HachemiAbderahim/projet/wiki/Tests)
 
+
+### TO DO : 
+* 
 
