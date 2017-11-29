@@ -22,3 +22,8 @@ Un autre build...
 Une fois ces tests effectués, si on refait un gradle build, on remarque que les tests du premier build passent mais on a de nouveaux problèmes sur les classes du packages ``controller.controllerTest``
 Affichant deux fois ``ClassMethod`` comme étant les tests ratés. avec une erreur de base de données ``Failed to create database 'simpleDb'``
 
+
+### Tester les aspects réseaux 
+
+Étant donné que deux pairs ne peuvent être lancés en même temps sur le même serveur, aucun test réseau ne peut étre effectué. Pour contourner ce problème, on devrait probablement utiliser soit un serveur avec un IP fixe quelque part ou un conteneur "docker" qui pourrait lancer d'autres pairs pendant les tests.
+
