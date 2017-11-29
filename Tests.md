@@ -10,7 +10,7 @@ Après avoir fait un premier build, plusieurs tests ne passent pas, notamment :
 1. Les deux méthodes 
 ``"test_B" et "test_C"`` dans le package ``"Controller.mannagers.CryptoMessageManagerDecoratorTest"`` qui affichent des erreurs d'inssertion
 
-2. La méthode ``"testStoreInKeystore"`` dans le package ``"Crypt.impl.certificate.X509V3GeneratorTest"`` qui affichent une erreur de comparaison
+2. La méthode ``"testStoreInKeystore"`` dans le package ``"Crypt.impl.certificate.X509V3GeneratorTest"`` qui affichent une erreur de comparaisonn, qu'on a pu corriger 
 
 3. Les méthodes ``"TestMessage" et "TestAdvertAsync"`` dans le package ``"Network.impl.EstablisherServiceTest"`` qui affichent des erreurs d'inssertion
 * Ce test ne peut pas être lancé comme un test de junit
