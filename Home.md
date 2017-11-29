@@ -39,7 +39,7 @@ Toutes les informations pour l'utilisation de SXP se trouvent ici [SXPwiki](http
 
  4. [Package: Model](https://github.com/HachemiAbderahim/projet/wiki/Model)  
  
- 5. Un dossier "Test", ou il y a tout les tests effectuer 
+ 5. Un dossier "Test", ou on trouve les fichiers de test, généralement JUnit, reflétant l'arborescence du projet 
 
 
 
