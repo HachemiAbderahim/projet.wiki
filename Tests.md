@@ -14,4 +14,4 @@ Après avoir fait un premier build, on aura plusieurs tests qui ne passent pas n
 
 3. Les méthodes ``"TestMessage" et "TestAdvertAsync"`` dans le package ``"Network.impl.EstablisherServiceTest"`` qui affichent des erreurs d'inssertion
 
-4. Dans le package``"protool.impl.SigmaEstablisherTest"`` des erreurs d'inssertion apparaisent
+4. Dans le package``"protool.impl.SigmaEstablisherTest"`` avec une erreur qui dit que l'entrée trop grande pour le chiffrement ElGamal avec 125 caractères
